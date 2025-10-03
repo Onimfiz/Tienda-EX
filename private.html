@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Productos</title>
+    <style>
+        body { font-family: 'DM Sans', sans-serif; margin: 0; }
+        .header { background: #060606; color: white; padding: 20px; display: flex; justify-content: space-between; align-items: center; font-weight: bold; }
+        .cart-info { display: flex; align-items: center; gap: 15px; }
+        .cart-box { background: rgb(255, 251, 0); color: rgb(5, 5, 5); padding: 10px 15px; border-radius: 15px; font-weight: bold; display: flex; align-items: center; gap: 10px; }
+        .cart-counter {color: rgb(0, 0, 0); font-weight: bold; font-size: 18px; align-items: center;}
+        button { padding: 10px; border: none; cursor: pointer; }
+        .logout-btn { background: rgb(255, 251, 0); color: rgb(0, 0, 0); padding: 10px 15px; border-radius: 15px; font-weight: bold; font-size: 18px; }
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px; }
+        .product-card { border: 1px solid #000000; padding: 15px; text-align: center; border-radius: 10px; }
+        .product-image { width: 100%; height: 150px; object-fit: contain; }
+        .add-to-cart-btn { background: rgb(0, 0, 0); color: rgb(255, 251, 0); width: 100%; margin-top: 10px; border-radius: 10px; font-weight: bold; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Tienda de Don Pepe</h1>
+        <div class="cart-info">
+            <div class="cart-box">
+                <h2 style="margin: 0; font-size: 18px;">Carrito:</h2>
+                <div id="cartCounter" class="cart-counter">0</div>
+            </div>
+            <button id="logoutBtn" class="logout-btn">Cerrar Sesión</button>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div id="loading" class="loading">Cargando productos...</div>
+        <div id="productsContainer" class="products-grid"></div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
